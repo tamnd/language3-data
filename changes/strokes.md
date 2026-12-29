@@ -1,3 +1,0 @@
-- Added: Stroke data for kana and for the kanji of the first Japanese units, from KanjiVG.
-- Added: Stroke data for the characters of the first Chinese units, from Make Me a Hanzi.
-- Added: `scripts/sources.py` adds characters, and it checks that each data file has a source, a licence and the correct hash.
