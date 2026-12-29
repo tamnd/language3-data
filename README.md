@@ -6,7 +6,19 @@ Language 3.0 is a free and open way to learn a language. It has a path of small 
 
 ## State
 
-There is no data here yet. The first two courses need no outside dictionary.
+| Folder | Content | Source | Licence |
+| --- | --- | --- | --- |
+| [strokes/kanjivg](strokes/kanjivg) | How to write kana and the kanji of the first Japanese units | [KanjiVG](https://kanjivg.tagaini.net) by Ulrich Apel | CC BY-SA 3.0 |
+| [strokes/makemeahanzi](strokes/makemeahanzi) | How to write the characters of the first Chinese units | [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), from fonts of Arphic Technology | Arphic Public License |
+
+[strokes/README.md](strokes/README.md) explains the form of the data and how to add characters. There is no dictionary here yet.
+
+## Rules for data
+
+- Each folder with data has a file `source.json` with the address, the version, the licence and the SHA-256 of the original.
+- No person changes a data file by hand. `scripts/sources.py` makes each file from the original.
+- Data from two sources is never in one file.
+- CI makes all files again from the originals. It fails when a file has no source or when one byte is different.
 
 ## The repositories
 
@@ -27,4 +39,4 @@ You can help without code. A person who grew up with a language can read one uni
 
 ## Licence
 
-The data is under CC BY-SA 4.0 ([LICENSE](LICENSE)), except a folder that has its own licence file. The scripts are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)).
+The data is under CC BY-SA 4.0 ([LICENSE](LICENSE)), except a folder that has its own licence file. The two folders in `strokes` have their own licences. The scripts are under the MIT licence ([LICENSE-CODE](LICENSE-CODE)).

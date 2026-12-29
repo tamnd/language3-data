@@ -1,0 +1,30 @@
+{
+  "name": "KanjiVG",
+  "author": "Ulrich Apel",
+  "home": "https://kanjivg.tagaini.net",
+  "licence": "CC-BY-SA-3.0",
+  "licence_file": "COPYING",
+  "credit": "The strokes come from KanjiVG (https://kanjivg.tagaini.net), copyright Ulrich Apel, under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Language 3.0 changed the form of the data.",
+  "version": "r20260714",
+  "retrieved": "2026-12-29",
+  "changed": "We took some of the characters, left out the parts and the types of the strokes, and added points along each stroke. The paths are the paths of the original.",
+  "changed_on": "2026-12-29",
+  "reader": "kanjivg",
+  "downloads": [
+    {
+      "url": "https://github.com/KanjiVG/kanjivg/releases/download/r20260714/kanjivg-20260714.xml.gz",
+      "bytes": 3608635,
+      "sha256": "d4a8e5e11533fe6a5d81a158b2c153964322641d2982c90a919461f3c06dca6b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/KanjiVG/kanjivg/d95a97627fd9fe5b2c8d06ca81e38149609c0c1e/COPYING",
+      "bytes": 20595,
+      "sha256": "d255e07978fd16ddfec38bc59dc9d857b885dd44ddbf4e79baf207d30746bdcc",
+      "keep": "COPYING"
+    }
+  ],
+  "files": {
+    "COPYING": "d255e07978fd16ddfec38bc59dc9d857b885dd44ddbf4e79baf207d30746bdcc",
+    "strokes.jsonl": "93829b54156e3a0cad63249d58df7d00194bc3a9d303d8b405982661393a30d3"
+  }
+}
