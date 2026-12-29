@@ -1,1 +1,0 @@
-- Added: `source.json` has the field `languages`. It says which languages take their strokes from the folder.
