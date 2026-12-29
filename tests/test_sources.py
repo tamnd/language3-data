@@ -124,6 +124,11 @@ class Faults(unittest.TestCase):
         self.record(licence=None)
         self.finds("a field is empty, missing or unknown")
 
+    def test_languages(self):
+        for wrong in ([], "ja", ["Japanese"], [["ja"]]):
+            self.record(languages=wrong)
+            self.finds("strokes/kanjivg/source.json: ")
+
     def test_licence_that_we_do_not_take(self):
         self.record(licence="CC-BY-NC-4.0")
         self.finds("the licence `CC-BY-NC-4.0` is not in the list")

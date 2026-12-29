@@ -37,7 +37,7 @@ OWN_FOLDERS = {".github", "changes", "scripts", "tests"}
 OWN_FILES = {".editorconfig", ".gitattributes", ".gitignore", "CHANGELOG.md", "CONTRIBUTING.md", "LICENSE",
              "LICENSE-CODE", "README.md", "SECURITY.md", "strokes/README.md"}
 FIELDS = {"name", "author", "home", "licence", "licence_file", "credit", "version", "retrieved", "changed",
-          "changed_on", "reader", "downloads", "files"}
+          "changed_on", "languages", "reader", "downloads", "files"}
 LICENCES = {"CC0-1.0", "CC-BY-3.0", "CC-BY-4.0", "CC-BY-SA-3.0", "CC-BY-SA-4.0", "Arphic-1999"}
 LIMIT = 100_000_000     # bytes of one original, and of its content when it is packed
 SIGNS = ("CJK UNIFIED", "HIRAGANA", "KATAKANA", "IDEOGRAPHIC ITERATION")
@@ -231,6 +231,8 @@ def load(root, folder):
         record = json.loads((root / folder / RECORD).read_text(encoding="utf-8"))
         items = record["downloads"]
         good = (set(record) == FIELDS and items and all(record.values()) and record["reader"] in READERS
+                and isinstance(record["languages"], list)
+                and all(re.fullmatch(r"[a-z]{2,3}", x) for x in record["languages"])
                 and all({"url", "bytes", "sha256"} <= set(x) <= {"url", "bytes", "sha256", "keep"} for x in items)
                 and sum("keep" not in x for x in items) == 1)
     except (ValueError, KeyError, TypeError, OSError) as e:

@@ -58,6 +58,7 @@ python3 -I scripts/sources.py all strokes/makemeahanzi --out build/hanzi.jsonl
 | `licence`, `licence_file`, `credit` | The licence, its text in this folder, and the credit to show |
 | `retrieved` | The day when we got the original |
 | `changed`, `changed_on` | What we changed, and the day of the last change |
+| `languages` | The codes of the languages that take their strokes from this folder. `lhb pack --strokes` uses the list |
 | `reader` | The part of `scripts/sources.py` that reads the original |
 | `downloads` | The address, the size and the SHA-256 of each original. A file with `keep` goes into the folder with no change |
 | `files` | The SHA-256 of each file in the folder |

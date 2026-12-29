@@ -9,6 +9,9 @@
   "retrieved": "2026-12-29",
   "changed": "We took some of the characters, and turned the y axis so that it goes down as in SVG.",
   "changed_on": "2026-12-29",
+  "languages": [
+    "zh"
+  ],
   "reader": "makemeahanzi",
   "downloads": [
     {
