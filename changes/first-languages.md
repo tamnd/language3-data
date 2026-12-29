@@ -1,1 +1,0 @@
-- Changed: The README names the six first languages and the three groups of learners.
