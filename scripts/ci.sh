@@ -5,4 +5,6 @@ cd "$(dirname "$0")/.."
 
 python3 scripts/changes.py check ${CHANGES_BASE:+--base "$CHANGES_BASE"}
 python3 scripts/style.py
+python3 -m unittest discover tests
+python3 -I scripts/sources.py check --rebuild
 echo "ci: all checks passed"

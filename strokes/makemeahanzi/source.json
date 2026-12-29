@@ -1,0 +1,37 @@
+{
+  "name": "Make Me a Hanzi",
+  "author": "Arphic Technology Co., Ltd. (the fonts) and the project Make Me a Hanzi (the strokes)",
+  "home": "https://github.com/skishore/makemeahanzi",
+  "licence": "Arphic-1999",
+  "licence_file": "ARPHICPL.TXT",
+  "credit": "The strokes come from Make Me a Hanzi (https://github.com/skishore/makemeahanzi), which made them from the fonts AR PL KaitiM GB and AR PL UKai. Copyright (C) 1999 Arphic Technology Co., Ltd., under the Arphic Public License. There is no warranty. Language 3.0 changed the form of the data.",
+  "version": "bddc96d41bef78427ed0e034e9f7e31d71fd1b92",
+  "retrieved": "2026-12-29",
+  "changed": "We took some of the characters, and turned the y axis so that it goes down as in SVG.",
+  "changed_on": "2026-12-29",
+  "reader": "makemeahanzi",
+  "downloads": [
+    {
+      "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/graphics.txt",
+      "bytes": 30778076,
+      "sha256": "a28c478b5178e98f67f510b2d52fde08a69dc664654ef43498253b9b764d46ee"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/APL/english/ARPHICPL.TXT",
+      "bytes": 6901,
+      "sha256": "3a5e90c0957524a89e48203febcd4492ca4393678abaa7e5b4d70f3ff32b386d",
+      "keep": "ARPHICPL.TXT"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/skishore/makemeahanzi/bddc96d41bef78427ed0e034e9f7e31d71fd1b92/COPYING",
+      "bytes": 1016,
+      "sha256": "26fa6b699b32401de4b75a4af574c2e0a99b3df6cb12df9313d257ee4634359c",
+      "keep": "COPYING"
+    }
+  ],
+  "files": {
+    "ARPHICPL.TXT": "3a5e90c0957524a89e48203febcd4492ca4393678abaa7e5b4d70f3ff32b386d",
+    "COPYING": "26fa6b699b32401de4b75a4af574c2e0a99b3df6cb12df9313d257ee4634359c",
+    "strokes.jsonl": "e460fbbb3f33c789de8cd1a92f9e9cbe30bb3c42d7e7270eb95902b98338362f"
+  }
+}
