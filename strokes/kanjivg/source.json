@@ -9,6 +9,9 @@
   "retrieved": "2026-12-29",
   "changed": "We took some of the characters, left out the parts and the types of the strokes, and added points along each stroke. The paths are the paths of the original.",
   "changed_on": "2026-12-29",
+  "languages": [
+    "ja"
+  ],
   "reader": "kanjivg",
   "downloads": [
     {
