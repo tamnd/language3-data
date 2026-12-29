@@ -2,7 +2,7 @@
 
 Open language data of other projects that is under share-alike terms, with its sources, its licences and the scripts that fetch it.
 
-Language 3.0 is a free and open way to learn a language. It has a path of small units, a handbook that explains the grammar, stories with the same people in each unit, and data that other projects can use. The first course is Vietnamese for English speakers. The second is English for Vietnamese speakers.
+Language 3.0 is a free and open way to learn a language. It has a path of small units, a handbook that explains the grammar, stories with the same people in each unit, and data that other projects can use. The first languages are Vietnamese, English, Chinese, Japanese, Esperanto and Latin, for people who speak English, Vietnamese or Chinese.
 
 ## State
 
